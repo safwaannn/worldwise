@@ -1,0 +1,52 @@
+{
+  "cities": [
+    {
+      "id": "46b9",
+      "cityName": "Laluenga",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-08-27T16:01:27.307Z",
+      "notes": "wsawq",
+      "position": {
+        "lat": "42.01459540970807",
+        "lng": "-0.017693825887674652"
+      }
+    },
+    {
+      "id": "35c6",
+      "cityName": "Laluenga",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-08-27T16:01:59.625Z",
+      "notes": "adw",
+      "position": {
+        "lat": "42.0108940642981",
+        "lng": "-0.027818765592562137"
+      }
+    },
+    {
+      "id": "9308",
+      "cityName": "Barbastro",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2025-08-28T14:54:59.394Z",
+      "notes": "wqdqaw",
+      "position": {
+        "lat": "42.03574522386889",
+        "lng": "0.13179204016495305"
+      }
+    },
+    {
+      "id": "568d",
+      "cityName": "Burenhayrhan",
+      "country": "Mongolia",
+      "emoji": "🇲🇳",
+      "date": "2025-08-28T14:55:24.052Z",
+      "notes": "",
+      "position": {
+        "lat": "45.97904580296106",
+        "lng": "91.51457407112044"
+      }
+    }
+  ]
+}
